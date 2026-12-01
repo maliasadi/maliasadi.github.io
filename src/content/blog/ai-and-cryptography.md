@@ -1,7 +1,7 @@
 ---
 title: "AI found a quantum attack on post-quantum crypto. Don't panic yet."
 description: "The new lattice result is real, and galactic. Nothing we actually use has been broken."
-date: 2026-12-01
+date: 2026-11-30
 tags: ["ai", "cryptography"]
 ---
 
