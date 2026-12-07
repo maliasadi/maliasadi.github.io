@@ -5,11 +5,9 @@ date: 2026-11-30
 tags: ["ai", "cryptography"]
 ---
 
-This week an AI model helped find a quantum algorithm that attacks the math behind the new post-quantum encryption standards, the same standards meant to protect us from quantum computers. The headlines wrote themselves. If you stopped at the first sentence, you could be forgiven for thinking the internet was about to fall over.
+This week an AI model found a quantum algorithm that attacks the math behind the new post-quantum encryption standards, the same standards meant to protect us from quantum computers. The headlines wrote themselves. If you stopped at the first sentence, you could be forgiven for thinking the internet was about to fall over.
 
-The rest of the story is quieter. [A group of 21 cryptographers](https://cirg.org/statements/1/) reviewed the work and call the scale of the attack galactic. As they put it, even 2^1000 quantum operations would still be far below the cost of running the attack against the smallest keys in the standards, ML-KEM-512 and ML-DSA-44, and that is under assumptions that favor the attacker. Their advice is to keep migrating.
-
-Dates, figures, and quotes come from the linked pages.
+The rest of the story is quieter. [A group of 21 cryptographers](https://cirg.org/statements/1/) reviewed the work and call the scale of the attack galactic. As they put it, even (say) 2^1000 quantum operations would be far below the cost for the smallest parameter sets, ML-KEM-512 and ML-DSA-44, even under assumptions that favor the attacker. Their advice is to keep migrating.
 
 What changed is not our security today. It is who, or what, is doing the math.
 
@@ -33,7 +31,7 @@ AI is also speeding up the work of proving that code matches a specification. Th
 
 None of this has broken anything we rely on. RSA-2048, elliptic-curve cryptography, AES, ML-KEM, and ML-DSA are still standing. Nobody has shown a machine-learning model recovering AES or RSA keys from ciphertext alone. When you see "AI broke encryption," it almost always means a leaky chip, a bug in a library, a weakened toy version of a cipher, or, this week, a theoretical attack too expensive to run.
 
-The practical advice is straightforward. The first post-quantum standards came out in August 2024. NIST's transition report, [finalized in October 2026](https://csrc.nist.gov/pubs/ir/8547/final), says it will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow it after 2035. Keep going. Prefer the highest security level a system can afford. Combine schemes that rest on different mathematics, so one surprise does not take down the session. And build the system so you can swap a scheme out quickly if you have to.
+The practical advice is straightforward. The first post-quantum standards came out in August 2024. NIST's transition report, [finalized in October 2026](https://csrc.nist.gov/pubs/ir/8547/final), says it will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035. Keep going. Prefer the highest security level a system can afford. Combine schemes that rest on different mathematics, so one surprise does not take down the session. And build the system so you can swap a scheme out quickly if you have to.
 
 The reason I trust this week's result enough to write about it is not the headline. It is that a group of 21 cryptographers published an assessment of it, and the papers were released with machine-checked proofs.
 
