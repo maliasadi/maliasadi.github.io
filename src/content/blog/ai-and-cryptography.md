@@ -7,7 +7,7 @@ tags: ["ai", "cryptography"]
 
 This week an AI model found a quantum algorithm that attacks the math behind the new post-quantum encryption standards, the same standards meant to protect us from quantum computers. The headlines wrote themselves. If you stopped at the first sentence, you could be forgiven for thinking the internet was about to fall over.
 
-The rest of the story is quieter. [A group of 21 cryptographers](https://cirg.org/statements/1/) reviewed the work and call the scale of the attack galactic. As they put it, even (say) 2^1000 quantum operations would be far below the cost for the smallest parameter sets, ML-KEM-512 and ML-DSA-44, even under assumptions that favor the attacker. Their advice is to keep migrating.
+The rest of the story is quieter. [The Cryptography Incident Review Group](https://cirg.org/statements/1/) reviewed the results and published a statement on 30 November 2026. They call the scale of the attack galactic. As they put it, even (say) 2^1000 quantum operations would be far below the cost for the smallest parameter sets, ML-KEM-512 and ML-DSA-44, even under assumptions that favor the attacker. Their advice is to keep migrating.
 
 What changed is not our security today. It is who, or what, is doing the math.
 
@@ -25,14 +25,14 @@ The result published this week is a quantum algorithm for certain problems that 
 
 Cryptographers have a word for a cost on that scale: galactic.
 
-That is the opposite of the estimates I actually watch. A [2025 paper](https://arxiv.org/abs/2505.15917) estimated that a machine with fewer than a million noisy qubits might factor a 2048-bit RSA key in under a week. That is still an estimate, under a list of hardware assumptions, and no such machine exists. But it is the sort of number that makes a migration schedule feel real. An attack that still costs far more than 2^1000 quantum operations is not.
+That is the opposite of the estimates I actually watch. A [2025 paper](https://arxiv.org/abs/2505.15917) estimated that a machine with fewer than a million noisy qubits might factor a 2048-bit RSA key in under a week. That is still an estimate, under a list of hardware assumptions, and today's quantum computers are nowhere near that scale. But it is the sort of number that makes a migration schedule feel real. An attack that still costs far more than 2^1000 quantum operations is not.
 
 AI is also speeding up the work of proving that code matches a specification. This November, researchers using [AlphaProof Code](https://deepmind.google/blog/introducing-alphaproof-code/) produced Lean proofs that the compiled code of the Signal protocol has properties such as keeping messages protected before and after a device is temporarily compromised. Every proof is checked by the proof assistant. People still have to vet the specification itself. A tidy proof of the wrong property will miss a real bug. In October, researchers used AI agents to [build a new verified crypto library](https://risemsr.github.io/blog/2026-10-20-hacl-pulse/) from scratch in about six weeks, covering the algorithms in HACL*. The proofs are new. They are not a reuse of the old ones.
 
-None of this has broken anything we rely on. RSA-2048, elliptic-curve cryptography, AES, ML-KEM, and ML-DSA are still standing. Nobody has shown a machine-learning model recovering AES or RSA keys from ciphertext alone. When you see "AI broke encryption," it almost always means a leaky chip, a bug in a library, a weakened toy version of a cipher, or, this week, a theoretical attack too expensive to run.
+None of this has broken anything we rely on. RSA-2048, elliptic-curve cryptography, AES, ML-KEM, and ML-DSA are still standing. I haven't seen a machine-learning model recovering AES or RSA keys from ciphertext alone. When you see "AI broke encryption," it almost always means a leaky chip, a bug in a library, a weakened toy version of a cipher, or, this week, a theoretical attack too expensive to run.
 
 The practical advice is straightforward. The first post-quantum standards came out in August 2024. NIST's transition report, [finalized in October 2026](https://csrc.nist.gov/pubs/ir/8547/final), says it will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035. Keep going. Prefer the highest security level a system can afford. Combine schemes that rest on different mathematics, so one surprise does not take down the session. And build the system so you can swap a scheme out quickly if you have to.
 
-The reason I trust this week's result enough to write about it is not the headline. It is that a group of 21 cryptographers published an assessment of it, and the papers were released with machine-checked proofs.
+The reason I trust this week's result enough to write about it is not the headline. It is that the Cryptography Incident Review Group published an assessment of it, and the papers were released with machine-checked proofs.
 
 The junior cryptanalyst now works all night. That is new. It is not a reason to panic, or to stop the migration, or to skip the part where a human reads the proof.
