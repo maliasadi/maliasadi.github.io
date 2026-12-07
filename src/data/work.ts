@@ -1,5 +1,5 @@
 /**
- * Work page entries, newest first.
+ * Research page entries, newest first.
  * Set `secondary` for a smaller blog or tutorial card.
  * To add a paper, insert it in this list.
  */

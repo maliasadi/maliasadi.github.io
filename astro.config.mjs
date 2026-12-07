@@ -8,7 +8,8 @@ export default defineConfig({
   site: 'https://maliasadi.github.io',
   trailingSlash: 'always',
   redirects: {
-    '/talks': '/work/',
+    '/talks': '/research/',
+    '/work': '/research/',
   },
   markdown: {
     shikiConfig: {

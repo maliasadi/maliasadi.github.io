@@ -1,4 +1,4 @@
-/* Work timeline. Loaded only with the Work page. */
+/* Research timeline. Loaded only with the Research page. */
 
 body:has(.work-page) main {
   padding-bottom: 0;

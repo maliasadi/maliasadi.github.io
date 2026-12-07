@@ -235,10 +235,10 @@ function revealStatic() {
   gsap.set('#ch5 .ch5-blochs', { opacity: 0 });
   gsap.set('#ch1 .arrow-sci, #ch1 .arrow-lead, #ch2 .arrow-sci, #ch2 .arrow-lead, #ch3 .arrow-sci, #ch3 .arrow-sw, #ch3 .arrow-lead', shrinkOrigin);
   gsap.set('#ch1 .arrow-sw, #ch2 .arrow-sw', fullOrigin);
-  gsap.set('#amp-bars .bar-row[data-ket="1000"] .fill', { width: '44.7%' });
+  gsap.set('#amp-bars .bar-row[data-ket="1000"] .fill', { width: '50.0%' });
   gsap.set('#amp-bars .bar-row[data-ket="0100"] .fill', { width: '54.8%' });
   gsap.set('#amp-bars .bar-row[data-ket="0010"] .fill', { width: '59.2%' });
-  gsap.set('#amp-bars .bar-row[data-ket="0001"] .fill', { width: '38.7%' });
+  gsap.set('#amp-bars .bar-row[data-ket="0001"] .fill', { width: '31.6%' });
   tileEls.forEach(({ el }) => {
     el.style.opacity = '1';
     el.classList.add('on');
@@ -357,10 +357,10 @@ if (!reduceMotion) {
   ch5.to('.t-gold, .t-cyan, .t-sand', { strokeDashoffset: 0, ease: 'none', duration: 0.85 }, 0)
     .to('.t-finance, .t-finance-glow', { strokeDashoffset: 0, ease: 'none', duration: 1.2 }, 0.35)
     .to('.t-aura, .t-bell, .ch5-ugate, .ch5-measure', { opacity: 1, duration: 0.5 }, 1.0)
-    .to('#amp-bars .bar-row[data-ket="1000"] .fill', { width: '44.7%', duration: 0.5 }, 1.55)
+    .to('#amp-bars .bar-row[data-ket="1000"] .fill', { width: '50.0%', duration: 0.5 }, 1.55)
     .to('#amp-bars .bar-row[data-ket="0100"] .fill', { width: '54.8%', duration: 0.5 }, 1.75)
     .to('#amp-bars .bar-row[data-ket="0010"] .fill', { width: '59.2%', duration: 0.5 }, 1.95)
-    .to('#amp-bars .bar-row[data-ket="0001"] .fill', { width: '38.7%', duration: 0.5 }, 2.15)
+    .to('#amp-bars .bar-row[data-ket="0001"] .fill', { width: '31.6%', duration: 0.5 }, 2.15)
     .to('.measure-me', { opacity: 1, y: 0, duration: 0.5 }, 2.55);
   attachAutoplay('ch5', ch5);
 } else {
@@ -437,10 +437,10 @@ ScrollTrigger.create({
 });
 
 const OUTCOMES = [
-  { ket: '|1000\u27e9', bits: [1, 0, 0, 0] as const, p: 0.2 },
+  { ket: '|1000\u27e9', bits: [1, 0, 0, 0] as const, p: 0.25 },
   { ket: '|0100\u27e9', bits: [0, 1, 0, 0] as const, p: 0.3 },
   { ket: '|0010\u27e9', bits: [0, 0, 1, 0] as const, p: 0.35 },
-  { ket: '|0001\u27e9', bits: [0, 0, 0, 1] as const, p: 0.15 },
+  { ket: '|0001\u27e9', bits: [0, 0, 0, 1] as const, p: 0.1 },
 ];
 
 function sampleOutcome() {
@@ -484,10 +484,10 @@ function collapseTo(outcome: (typeof OUTCOMES)[number]) {
 }
 
 function reprepareAndSample() {
-  gsap.set('#amp-bars .bar-row[data-ket="1000"] .fill', { width: '44.7%' });
+  gsap.set('#amp-bars .bar-row[data-ket="1000"] .fill', { width: '50.0%' });
   gsap.set('#amp-bars .bar-row[data-ket="0100"] .fill', { width: '54.8%' });
   gsap.set('#amp-bars .bar-row[data-ket="0010"] .fill', { width: '59.2%' });
-  gsap.set('#amp-bars .bar-row[data-ket="0001"] .fill', { width: '38.7%' });
+  gsap.set('#amp-bars .bar-row[data-ket="0001"] .fill', { width: '31.6%' });
   collapseTo(sampleOutcome());
 }
 
